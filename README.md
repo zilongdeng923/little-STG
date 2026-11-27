@@ -1,1 +1,1 @@
-To play this little game go to https://zilongdeng923.github.io/little-STG/
+To play this little game visit https://zilongdeng923.github.io/little-STG/
